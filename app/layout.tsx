@@ -22,14 +22,15 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Braulio De Leon - Senior / Staff Frontend Engineer",
+    default: "Braulio De Leon - Senior Software Engineer",
     template: "%s | Braulio De Leon",
   },
   description:
-    "Senior / Staff Frontend Engineer focused on payments, auth and checkout. 15+ years building enterprise frontends in React and TypeScript for US companies, including American Express and Toyota.",
+    "Senior Software Engineer, frontend-heavy full stack in TypeScript. 15+ years building enterprise frontends in React and Next.js for US companies, including American Express and Toyota.",
   keywords: [
-    "staff frontend engineer",
+    "senior software engineer",
     "senior frontend engineer",
+    "full stack",
     "react",
     "typescript",
     "nextjs",
@@ -43,16 +44,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "/",
-    title: "Braulio De Leon - Senior / Staff Frontend Engineer",
+    title: "Braulio De Leon - Senior Software Engineer",
     description:
-      "Senior / Staff Frontend Engineer · Payments, Auth & Checkout · React · TypeScript",
+      "Senior Software Engineer · Frontend-heavy Full Stack · React · Next.js · TypeScript",
     siteName: "Braulio De Leon",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Braulio De Leon - Senior / Staff Frontend Engineer",
+    title: "Braulio De Leon - Senior Software Engineer",
     description:
-      "Senior / Staff Frontend Engineer · Payments, Auth & Checkout · React · TypeScript",
+      "Senior Software Engineer · Frontend-heavy Full Stack · React · Next.js · TypeScript",
   },
 };
 

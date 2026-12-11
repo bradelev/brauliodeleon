@@ -9,7 +9,11 @@ const skillGroups: SkillGroup[] = [
   {
     title: "Frontend",
     items:
-      "React, Next.js, TypeScript, Angular, Nx monorepos, accessibility (a11y), i18n",
+      "React, Next.js, TypeScript, Angular, Nx monorepos, Material UI, accessibility (WCAG), i18n",
+  },
+  {
+    title: "Backend & Data",
+    items: "Node.js, NestJS, PostgreSQL, Prisma, REST, WhatsApp Business API",
   },
   {
     title: "Payments & Auth",
@@ -18,7 +22,7 @@ const skillGroups: SkillGroup[] = [
   {
     title: "AI & Tooling",
     items:
-      "Agentic development with Claude Code, PRD-driven agent workflows, Node.js, PostgreSQL / Supabase, Prisma, CI/CD",
+      "Agentic development with Claude Code, PRD-driven agent workflows, CI/CD with GitHub Actions, Jest",
   },
 ];
 
@@ -27,20 +31,20 @@ export function About(): JSX.Element {
     <Section id="about" label="About">
       <div className="max-w-2xl space-y-5 leading-relaxed text-muted sm:text-[1.0625rem]">
         <p>
-          I work in React and TypeScript today, with a long Angular background.
-          My focus is on the flows where mistakes are expensive: payments,
-          authentication and checkout, shipped incrementally behind feature
-          flags with safe rollback.
+          I work across the TypeScript stack, frontend first: React and Next.js
+          today, with a long Angular background, and Node.js and PostgreSQL on
+          the backend. On enterprise platforms my focus has been the flows where
+          mistakes are expensive: payments, authentication and checkout, shipped
+          incrementally behind feature flags with safe rollback.
         </p>
         <p>
-          I was Head of Engineering at Arionkoder (hiring, team leads, internal
-          tooling). Now I&apos;m focused on hands-on, staff-level individual
-          contributor work, building with AI agents as part of my daily
-          workflow.
+          I was Head of Engineering at Arionkoder (7 Team Leads, 30+ engineers).
+          Now I&apos;m focused on hands-on work, building with AI agents as part
+          of my daily workflow.
         </p>
       </div>
 
-      <dl className="mt-10 grid gap-6 sm:grid-cols-3">
+      <dl className="mt-10 grid gap-6 sm:grid-cols-2">
         {skillGroups.map(({ title, items }) => (
           <div key={title}>
             <dt className="font-mono text-[0.8125rem] text-subtle">{title}</dt>

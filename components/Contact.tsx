@@ -22,9 +22,7 @@ export function Contact(): JSX.Element {
   return (
     <Section id="contact" label="Contact">
       <p className="max-w-2xl text-xl leading-snug sm:text-2xl">
-        I&apos;m looking for a senior or staff-level, hands-on frontend role
-        with a remote US team. If that sounds like your team, I&apos;d like to
-        hear from you.
+        Email is the best way to reach me. I usually reply within a day.
       </p>
       <dl className="mt-8 grid gap-x-8 gap-y-3 font-mono text-[0.9375rem] sm:grid-cols-[6rem_1fr]">
         {contactLinks.map(({ label, href, text, external }) => (

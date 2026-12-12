@@ -17,13 +17,15 @@ export function Hero(): JSX.Element {
         Braulio De Leon
       </h1>
       <p className="mt-6 text-xl leading-snug text-muted sm:text-2xl">
-        Senior / Staff Frontend Engineer. I build the flows where mistakes are
-        expensive: payments, authentication and checkout.
+        Senior Software Engineer, frontend-heavy full stack in TypeScript. I
+        build the flows where mistakes are expensive: payments, authentication
+        and checkout.
       </p>
       <p className="mt-5 leading-relaxed text-muted sm:text-[1.0625rem]">
         15+ years on enterprise frontends for US companies, including American
-        Express and Toyota. Most recently I owned the frontend of 3D Secure card
-        authentication for the Amex travel platform.
+        Express and Toyota. On the Amex travel platform I owned the frontend of
+        3D Secure card authentication. Since October 2026 I&apos;ve been
+        building Anem Agenda, a booking and CRM platform with real clients.
       </p>
       <ul className="mt-6 flex flex-wrap gap-x-6 font-mono text-[0.9375rem]">
         {links.map(({ href, label, external }) => (

@@ -2,7 +2,7 @@ import { readFile } from "fs/promises";
 import path from "path";
 import { ImageResponse } from "next/og";
 
-export const alt = "Braulio De Leon, Senior / Staff Frontend Engineer";
+export const alt = "Braulio De Leon, Senior Software Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -61,8 +61,8 @@ export default async function OpengraphImage(): Promise<ImageResponse> {
             maxWidth: 900,
           }}
         >
-          Senior / Staff Frontend Engineer. Payments, authentication and
-          checkout in React and TypeScript.
+          Senior Software Engineer. Frontend-heavy full stack in React, Next.js
+          and TypeScript.
         </div>
       </div>
       <div

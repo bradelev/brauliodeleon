@@ -1,10 +1,8 @@
 # brauliodeleon.com
 
-Personal website and blog of **Braulio De Leon**, Staff Frontend Engineer focused on payments, auth and checkout (React · TypeScript).
+Personal website and blog of **Braulio De Leon**, Senior Software Engineer, frontend-heavy full stack (React · Next.js · TypeScript).
 
 **Live:** [brauliodeleon.com](https://brauliodeleon.com) · **CV:** [PDF](https://brauliodeleon.com/braulio-de-leon-cv.pdf) · **LinkedIn:** [in/brauliodeleon](https://linkedin.com/in/brauliodeleon)
-
-> Looking for my main side project? See [vaig-scheduling](https://github.com/bradelev/vaig-scheduling): scheduling and WhatsApp reminders for a local clinic, built with an agent-driven workflow (Next.js, Supabase, Claude Code).
 
 ## What this repo shows
 

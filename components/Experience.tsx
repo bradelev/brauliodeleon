@@ -2,6 +2,7 @@ import { Section } from "@/components/Section";
 
 type Role = {
   company: string;
+  url?: string;
   title: string;
   previousTitle?: string;
   period: string;
@@ -11,11 +12,24 @@ type Role = {
 
 const roles: Role[] = [
   {
+    company: "Anem Agenda",
+    url: "https://anemagenda.com",
+    title: "Software Engineer · self-employed",
+    period: "Oct 2026 – Present",
+    stack:
+      "Next.js · React · TypeScript · Node.js · PostgreSQL · WhatsApp Business API · Claude Code",
+    highlights: [
+      "Building a multi-tenant booking and CRM platform for service businesses, from planning to production, with real clients.",
+      "Covers booking management, reminders, payments with Mercado Pago, reviews and usage metrics.",
+      "Built with agentic workflows on Claude Code: from PRDs and ADRs that document decisions to implementation with parallel agents and guardrails, adversarial reviews and CI pipelines.",
+    ],
+  },
+  {
     company: "iSeatz, American Express Travel Platform",
     title: "Senior Frontend Engineer · via Arionkoder",
     period: "Apr 2024 – Oct 2026",
     stack:
-      "React · Next.js · TypeScript · Nx monorepo · OAuth / mTLS · JWE · Contentful · Feature flags",
+      "React · Next.js · TypeScript · GraphQL · Nx monorepo · OAuth / mTLS · JWE · Contentful · Material UI · Feature flags · Playwright",
     highlights: [
       "Owned the frontend of 3D Secure card authentication with American Express, a payments-compliance requirement for the Canadian market, delivered end to end with Amex, infrastructure and business analysts. It became the shared foundation for all three lines of business on the platform.",
       "Became the go-to engineer for Amex authentication issues across teams: represented engineering in cross-team delivery syncs with Amex, and made the flow safe for every team to build and test against without weakening production compliance.",
@@ -26,7 +40,7 @@ const roles: Role[] = [
   {
     company: "Arionkoder",
     title:
-      "Head of Engineering · Mar 2025 – Oct 2026 · 7 Team Leads, 34 people in total · alongside client delivery",
+      "Head of Engineering · Mar 2025 – Oct 2026 · 7 Team Leads, 30+ engineers · alongside client delivery",
     previousTitle: "Team Lead / Senior Frontend Engineer · Oct 2021 – Mar 2025",
     period: "Oct 2021 – Oct 2026",
     highlights: [
@@ -41,10 +55,11 @@ const roles: Role[] = [
     company: "Pariveda, Toyota Enterprise Platform",
     title: "Senior Frontend Engineer / Team Lead · via Arionkoder",
     period: "Oct 2021 – Apr 2024",
-    stack: "Angular · TypeScript",
+    stack: "Angular · TypeScript · RxJS",
     highlights: [
-      "Stabilized a large, long-lived Angular codebase, bringing production error rates to an all-time low; recognized by product leadership as a key project success.",
+      "Stabilized a large, long-lived Angular codebase, making releases more reliable.",
       "Led frontend work in a distributed team across 4 time zones (USA, India, Argentina, Colombia), setting the conventions, coding standards and review process the team adopted.",
+      "Internal Team Lead for the Arionkoder engineers on the account as it grew from 2 to 15+ people.",
     ],
   },
   {
@@ -54,6 +69,7 @@ const roles: Role[] = [
     stack: "Angular · AG-Grid · Internal tooling",
     highlights: [
       "Built data-intensive operations tools for the less-than-truckload (LTL) freight business: pickup and delivery management and route optimization, with large data grids synced to a live map.",
+      "Frontend lead on NCIS, built from scratch to manage all XPO customer records, working alongside the backend team.",
       "Contributed to the shared design system used by multiple teams; reviews, documentation and mentoring of junior engineers.",
     ],
   },
@@ -61,68 +77,64 @@ const roles: Role[] = [
 
 export function Experience(): JSX.Element {
   return (
-    <>
-      <Section id="experience" label="Experience">
-        <ol className="space-y-12">
-          {roles.map(
-            ({ company, title, previousTitle, period, stack, highlights }) => (
-              <li
-                key={`${company}-${period}`}
-                className="flex flex-col gap-2 lg:flex-row lg:gap-8"
-              >
-                <p className="shrink-0 pt-0.5 font-mono text-[0.8125rem] text-subtle lg:w-40">
-                  {period}
-                </p>
-                <div className="min-w-0 flex-1">
-                  <h3 className="text-lg font-semibold">{company}</h3>
-                  <p className="mt-0.5 text-muted">{title}</p>
-                  {previousTitle && (
-                    <p className="mt-0.5 text-muted">{previousTitle}</p>
+    <Section id="experience" label="Experience">
+      <ol className="space-y-12">
+        {roles.map(
+          ({
+            company,
+            url,
+            title,
+            previousTitle,
+            period,
+            stack,
+            highlights,
+          }) => (
+            <li
+              key={`${company}-${period}`}
+              className="flex flex-col gap-2 lg:flex-row lg:gap-8"
+            >
+              <p className="shrink-0 pt-0.5 font-mono text-[0.8125rem] text-subtle lg:w-40">
+                {period}
+              </p>
+              <div className="min-w-0 flex-1">
+                <h3 className="text-lg font-semibold">
+                  {url ? (
+                    <a
+                      href={url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="link"
+                    >
+                      {company}
+                    </a>
+                  ) : (
+                    company
                   )}
-                  <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-muted marker:text-subtle">
-                    {highlights.map((highlight) => (
-                      <li key={highlight}>{highlight}</li>
-                    ))}
-                  </ul>
-                  {stack && (
-                    <p className="mt-4 font-mono text-[0.8125rem] leading-relaxed text-subtle">
-                      {stack}
-                    </p>
-                  )}
-                </div>
-              </li>
-            )
-          )}
-        </ol>
+                </h3>
+                <p className="mt-0.5 text-muted">{title}</p>
+                {previousTitle && (
+                  <p className="mt-0.5 text-muted">{previousTitle}</p>
+                )}
+                <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-muted marker:text-subtle">
+                  {highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+                {stack && (
+                  <p className="mt-4 font-mono text-[0.8125rem] leading-relaxed text-subtle">
+                    {stack}
+                  </p>
+                )}
+              </div>
+            </li>
+          )
+        )}
+      </ol>
 
-        <p className="mt-12 text-[0.9375rem] text-muted lg:ml-48">
-          Earlier: Full Stack Engineer at BROS (2017–2018) and EDU Editorial
-          (2014–2016); independent developer (2009–2014).
-        </p>
-      </Section>
-
-      <Section id="side-project" label="Side project">
-        <h3 className="text-lg font-semibold">
-          Agent-driven development workflow
-        </h3>
-        <p className="mt-4 max-w-2xl leading-relaxed text-muted">
-          A small project to test an end-to-end AI-agent workflow on a real use
-          case: I wrote the PRDs and architecture and reviewed the output;
-          Claude Code agents implemented it. The result is a simple WhatsApp
-          reminder system (confirm or reschedule) used by a local clinic.
-        </p>
-        <p className="mt-4 font-mono text-[0.8125rem] leading-relaxed text-subtle">
-          Next.js · Supabase / PostgreSQL · WhatsApp Business API · Claude Code
-        </p>
-        <a
-          href="https://github.com/bradelev/vaig-scheduling"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-4 inline-block py-2 font-mono text-[0.9375rem] link"
-        >
-          github.com/bradelev/vaig-scheduling ↗
-        </a>
-      </Section>
-    </>
+      <p className="mt-12 text-[0.9375rem] text-muted lg:ml-48">
+        Earlier: Full Stack Engineer at BROS (2017–2018) and EDU Editorial
+        (2014–2016); independent developer (2010–2014).
+      </p>
+    </Section>
   );
 }
